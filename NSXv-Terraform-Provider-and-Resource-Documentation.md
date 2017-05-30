@@ -1,4 +1,4 @@
-# NSXv Provider
+## NSXv Provider
 
 ````` 
 provider "nsxv" {
@@ -9,6 +9,8 @@ provider "nsxv" {
   allow_unverified_ssl = true
 }
 `````
+
+## Resources
 
 1.  [Logical Switch](https://github.com/IBM-tfproviders/terraform-provider-nsxv/wiki/Logical-Switch-(-Network-Virtual-Wire-))
 
