@@ -1,4 +1,4 @@
-#### Logical Switch Resource Definition
+### Logical Switch Resource Definition
 ````
 resource "nsxv_logical_switch" "lsInst" {
   name="Logical Switch Name"
@@ -10,10 +10,36 @@ resource "nsxv_logical_switch" "lsInst" {
 }
 ````
 
-#### Defined attributes
-name- Mandatory
-scope_id - Mandatory
-description - Optional
-tenant_id - Optional
-control_plane_mode - Optional - defaults value - UNICAST_MODE
-guest_vlan_allowed - Optional - Defaults value - true
+***
+
+
+### Defined attributes
+
+1. **name**  : Mandatory
+2. **scope_id** : Mandatory
+3. **description** : Optional
+4. **tenant_id** : Optional
+5. **control_plane_mode** : Optional : default value - UNICAST_MODE : Choice { "UNICAST_MODE", "MULTICAST_MODE", "HYBRID"}
+5. **guest_vlan_allowed** : Optional : Default value - true
+
+
+***
+
+### Computed attributes
+
+1. **network_label** - vSphere equivalent port group name. This computed value serves network label to boot VMs
+2. **virtual_wire_id** - NSX object ID for Logic switch (Virtual Wire)
+
+***
+
+### Example
+````
+resource "nsxv_logical_switch" "LS1" {
+  name = "Web Network"
+  scope_id = "vdnscope-3"
+  description = "Network for Web tier"
+  tenant_id = "Super Market"
+  control_plane_mode = "UNICAST_MODE"
+  guest_vlan_allowed = true
+}
+````
