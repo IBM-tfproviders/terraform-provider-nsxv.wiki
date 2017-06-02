@@ -14,6 +14,7 @@ provider "nsxv" {
 
 1.  [Logical Switch](https://github.com/IBM-tfproviders/terraform-provider-nsxv/wiki/Logical-Switch-(-Network-Virtual-Wire-))
 2. [Edge](https://github.com/IBM-tfproviders/terraform-provider-nsxv/wiki/Edge)
+3. [Edge DHCP](https://github.com/IBM-tfproviders/terraform-provider-nsxv/wiki/Edge-DHCP)
 
 
 
