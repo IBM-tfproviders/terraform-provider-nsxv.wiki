@@ -13,7 +13,7 @@ provider "nsxv" {
 ## Resources
 
 1.  [Logical Switch](https://github.com/IBM-tfproviders/terraform-provider-nsxv/wiki/Logical-Switch-(-Network-Virtual-Wire-))
-
+2. [Edge](https://github.com/IBM-tfproviders/terraform-provider-nsxv/wiki/Edge)
 
 
 
