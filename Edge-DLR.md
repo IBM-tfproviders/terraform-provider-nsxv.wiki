@@ -22,7 +22,7 @@
 
 ***
 ### Example
-
+```
   resource "nsxv_edge_dlr" "dlr" {
         edge_id = "edge-327"
         interface {
@@ -39,4 +39,4 @@
                 logical_switch_id = "virtualwire-211"
         }
 }
-
+```
