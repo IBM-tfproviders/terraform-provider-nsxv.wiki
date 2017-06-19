@@ -1,6 +1,6 @@
 Edge DLR Resource Definition
 
-resource "nsxv_edge_dlr" "dlr" {
+ resource "nsxv_edge_dlr" "dlr" {
         edge_id = "Edge Id"
         interface {
                 name    = "Name of Interface"
@@ -8,4 +8,4 @@ resource "nsxv_edge_dlr" "dlr" {
                 mask = "Subnet Mask"
                 logical_switch_id = "Logical Switch Id/Virtual Wire Id
         }
-}
+ }
