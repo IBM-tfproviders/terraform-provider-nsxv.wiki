@@ -18,11 +18,12 @@
 2. **interface.name** :  Mandatory
 3. **interface.ip** :  Mandatory
 4. **interface.mask** : Mandatory
-5. **interface.logical_switch_id** = Mandatory
+5. **interface.logical_switch_id** : Mandatory
 
 ***
 ### Example
-resource "nsxv_edge_dlr" "dlr" {
+
+  resource "nsxv_edge_dlr" "dlr" {
         edge_id = "edge-327"
         interface {
                 name    = "intf1"
