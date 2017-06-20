@@ -1,16 +1,16 @@
 ### Edge DHCP Resource Definition
 
 ```
-resource "nsxv_edge_dhcp" "dhcp1" {
-    edge_id = "edge-1" # Mandatory
+resource "nsxv_edge_dhcp" "dhcp resource name" {
+    edge_id = <"Edge Id">
 
     logical_switch {
-        id = "virtualwire-1"
+        id = <"Virtualwire Id">
 
         subnet  {
-            cidr = "1.2.3.0/24" # Mandatory
-            default_gw = "1.2.3.1" # Optional
-            ip_pool = ["1.2.3.100-1.2.3.200","1.2.3.201-1.2.3.250"] # Optional
+            cidr = <"Cidr"> 
+            default_gw = <"Gateway IP Address"> 
+            ip_pool = <"IP Ranges">
         }
     }
 }
