@@ -19,7 +19,7 @@ resource "nsxv_edge_dhcp" "dhcp1" {
 
 ### Defined attributes
 1. **edge_id** : Mandatory
-2. **portgroup** : Mandatory
+2. **logical_switch** : Mandatory
 3. **cidr** : Mandatory
 3. **default_gw** : Optional
 4. **ip_range** : Optional
