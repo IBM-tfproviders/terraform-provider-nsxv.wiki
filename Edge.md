@@ -30,9 +30,11 @@ Default value `gatewayServices`.
 * **tenant_id** - (Optional) Tenant ID  
 * **folder** - (Optional) Name of the Folder under which Edge is created.
 * **appliances** - (Mandatory) Configures Appliances properties.
+
 The `appliances` block supports
 * **size** - (Optional) Size of the Appliance to be created. Supported Values: `compact`, `large`, `quadlarge` and `xlarge`. Default value `compact`.
 * **appliance** - (Mandatory) Configures each Appliance properties.
+
 The `appliance` block supports
 * **resource_pool_id** - (Mandatory) Id of the Resource Pool in which to launch the Appliance.
 * **datastore_id** - (Mandatory) Datastore for the Appliance disk.
