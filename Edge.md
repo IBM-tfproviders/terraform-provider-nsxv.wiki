@@ -1,17 +1,19 @@
-### Edge Resource Definition
+## Edge Resource Definition
+
+This resource can be used to create update and delete Edge in NSX environment.
 
 ```
-resource "nsxv_edge" "edge1" {
-    type = "Type of the Edge. gatewayServices or distributedRouter" 
-    name = "Edge Name"
-    description = "Description for the Edge"
-    tenant_id = "Tenant ID" 
-    folder = "folder"
+resource "nsxv_edge" "NameOfResource" {
+    type = <"Type of the Edge">
+    name = <"Edge Name">
+    description = <"Description of this Edge">
+    tenant_id = <"Tenant ID"> 
+    folder = <"Folder Name">
     appliances = {
-        size = "compact" # Optional
+        size = <"Size of the Appliance">
         appliance = {
-            resource_pool_id = "Resource Pool Id"
-            datastore_id = "Datastore Id"             
+            resource_pool_id = <"Resource Pool Id">
+            datastore_id = <"Datastore Id">
         }
     }
 }
@@ -19,16 +21,21 @@ resource "nsxv_edge" "edge1" {
 
 ***
 
-### Defined attributes
+### Attribute Definition
 
-1. **type** : Mandatory : gatewayServices or distributedRouter
-2. **name** : Optional
-3. **description** : Optional
-4. **tenant_id** : Optional
-5. **folder** : Optional
-6. **appliance** : Mandatory
-7. **resource_pool_id** : Mandatory
-8. **datastore_id** : Mandatory
+* **type** - (Mandatory) Type of the Edge to be created. Supported Values: `gatewayServices` and `distributedRouter`.
+Default value `gatewayServices`.
+* **name** - (Optional) Name of the Edge which is created.
+* **description** - (Optional) Description of the Edge.
+* **tenant_id** - (Optional) Tenant ID  
+* **folder** - (Optional) Name of the Folder under which Edge is created.
+* **appliances** - (Mandatory) Configures Appliances properties.
+The `appliances` block supports
+* **size** - (Optional) Size of the Appliance to be created. Supported Values: `compact`, `large`, `quadlarge` and `xlarge`. Default value `compact`.
+* **appliance** - (Mandatory) Configures each Appliance properties.
+The `appliance` block supports
+* **resource_pool_id** - (Mandatory) Id of the Resource Pool in which to launch the Appliance.
+* **datastore_id** - (Mandatory) Datastore for the Appliance disk.
 
 ***
 
