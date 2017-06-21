@@ -4,7 +4,7 @@
 resource "nsxv_edge_dhcp" "dhcp resource name" {
     edge_id = <"Edge Id">
     logical_switch {
-        id = <"Virtualwire Id">
+        id = <"Portgroup Id or Virtualwire Id">
         subnet  {
             cidr = <"Cidr"> 
             default_gw = <"Gateway IP Address"> 
