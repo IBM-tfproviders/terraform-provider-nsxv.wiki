@@ -26,7 +26,7 @@ The `logical_switch` block supports
 The `subnet` block supports
 * **cidr** - (Mandatory) Cidr to configure the interface.
 
-**Note** `cidr` should contain minimum 4 IPs. One for Vnic of the Edge, one for `default_gw` and 2 IPs for the `ip_pool`
+**Note**: `cidr` should contain minimum 4 IPs. One for Vnic of the Edge, one for `default_gw` and 2 IPs for the `ip_pool`
 * **default_gw** - (Optional) Default Gateway IP Address.
 * **ip_pool** - (Optional) IP Pool to be configured in DHCP.
 
