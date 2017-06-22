@@ -38,6 +38,7 @@ The `appliances` block supports
 The `appliance` block supports
 * **resource_pool_id** - (Mandatory) Id of the Resource Pool in which to launch the Appliance.
 * **datastore_id** - (Mandatory) Datastore for the Appliance disk.
+* **edge_id** - (Computed) ID of the edge service instance.
 
 ***
 
