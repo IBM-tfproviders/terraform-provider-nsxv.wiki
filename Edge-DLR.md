@@ -14,11 +14,11 @@
 ***
 
 ### Defined attributes
-1. **edge_id** - (Mandatory) Edge Id in which DLR Interfaces to be added.
-2. **interface.name** -  (Mandatory) Name of the Interface to be added
+1. **edge_id** - (Mandatory) Edge Id to which DLR Interfaces to be added.
+2. **interface.name** -  (Mandatory) Name of the Interface to be added.
 3. **interface.ip** -  (Mandatory) IP Address of the Interface.
 4. **interface.mask** - (Mandatory) Subnet Mask for the IP address added.
-5. **interface.logical_switch_id** - (Mandatory) Logical Switch ID of network where the Interface is connected to. 
+5. **interface.logical_switch_id** - (Mandatory) Logical Switch ID of the Network where the Interface is connected. 
 
 ***
 ### Example
