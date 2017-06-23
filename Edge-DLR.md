@@ -2,23 +2,23 @@
 
 ```
  resource "nsxv_edge_dlr" "dlr" {
-        edge_id = "Edge Id"
+        edge_id = <"Edge Id">
         interface {
-                name    = "Name of Interface"
-                ip = "IP Address"
-                mask = "Subnet Mask"
-                logical_switch_id = "Logical Switch Id/Virtual Wire Id
+                name    = <"Name of Interface">
+                ip = <"IP Address">
+                mask = <"Subnet Mask">
+                logical_switch_id = <"Logical Switch Id/Virtual Wire Id">
         }
  }
 ```
 ***
 
 ### Defined attributes
-1. **edge_id** : Mandatory
-2. **interface.name** :  Mandatory
-3. **interface.ip** :  Mandatory
-4. **interface.mask** : Mandatory
-5. **interface.logical_switch_id** : Mandatory
+1. **edge_id** - (Mandatory) Edge Id in which DLR Interfaces to be added.
+2. **interface.name** -  (Mandatory) Name of the Interface to be added
+3. **interface.ip** -  (Mandatory) IP Address of the Interface.
+4. **interface.mask** - (Mandatory) Subnet Mask for the IP address added.
+5. **interface.logical_switch_id** - (Mandatory) Logical Switch ID of network where the Interface is connected to. 
 
 ***
 ### Example
