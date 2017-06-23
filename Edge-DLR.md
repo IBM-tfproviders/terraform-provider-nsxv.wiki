@@ -20,7 +20,7 @@
 4. **interface.mask** - (Mandatory) Subnet Mask for the IP address added.
 5. **interface.logical_switch_id** - (Mandatory) Logical Switch ID of the Network where the Interface is connected. 
 
- * This IP address is the gateway IP of Subnet available in the network specified by logical_switch_id.
+ *This IP address is the gateway IP of Subnet available in the network specified by logical_switch_id.
 ***
 
 ### Example
